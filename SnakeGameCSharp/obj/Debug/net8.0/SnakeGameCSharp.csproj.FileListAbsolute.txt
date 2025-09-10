@@ -1,0 +1,14 @@
+C:\Users\Mohan\source\repos\SnakeGameCSharp\SnakeGameCSharp\bin\Debug\net8.0\SnakeGameCSharp.exe
+C:\Users\Mohan\source\repos\SnakeGameCSharp\SnakeGameCSharp\bin\Debug\net8.0\SnakeGameCSharp.deps.json
+C:\Users\Mohan\source\repos\SnakeGameCSharp\SnakeGameCSharp\bin\Debug\net8.0\SnakeGameCSharp.runtimeconfig.json
+C:\Users\Mohan\source\repos\SnakeGameCSharp\SnakeGameCSharp\bin\Debug\net8.0\SnakeGameCSharp.dll
+C:\Users\Mohan\source\repos\SnakeGameCSharp\SnakeGameCSharp\bin\Debug\net8.0\SnakeGameCSharp.pdb
+C:\Users\Mohan\source\repos\SnakeGameCSharp\SnakeGameCSharp\obj\Debug\net8.0\SnakeGameCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mohan\source\repos\SnakeGameCSharp\SnakeGameCSharp\obj\Debug\net8.0\SnakeGameCSharp.AssemblyInfoInputs.cache
+C:\Users\Mohan\source\repos\SnakeGameCSharp\SnakeGameCSharp\obj\Debug\net8.0\SnakeGameCSharp.AssemblyInfo.cs
+C:\Users\Mohan\source\repos\SnakeGameCSharp\SnakeGameCSharp\obj\Debug\net8.0\SnakeGameCSharp.csproj.CoreCompileInputs.cache
+C:\Users\Mohan\source\repos\SnakeGameCSharp\SnakeGameCSharp\obj\Debug\net8.0\SnakeGameCSharp.dll
+C:\Users\Mohan\source\repos\SnakeGameCSharp\SnakeGameCSharp\obj\Debug\net8.0\refint\SnakeGameCSharp.dll
+C:\Users\Mohan\source\repos\SnakeGameCSharp\SnakeGameCSharp\obj\Debug\net8.0\SnakeGameCSharp.pdb
+C:\Users\Mohan\source\repos\SnakeGameCSharp\SnakeGameCSharp\obj\Debug\net8.0\SnakeGameCSharp.genruntimeconfig.cache
+C:\Users\Mohan\source\repos\SnakeGameCSharp\SnakeGameCSharp\obj\Debug\net8.0\ref\SnakeGameCSharp.dll
